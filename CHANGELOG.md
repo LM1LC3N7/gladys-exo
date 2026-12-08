@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-08
+
 ### Changed
 
 - Trademark notice for exo (README, docs, third-party notices); no logo, the exo terms of use forbid the use of its official marks
@@ -33,5 +35,6 @@ the notes of the version's GitHub Release.
 - One request per network and interval, one at a time; pauses after 429, the
   gateway's quota and 5xx, and the refused key kept across restarts.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-exo/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-exo/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/LM1LC3N7/gladys-exo/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-exo/releases/tag/v0.1.1
