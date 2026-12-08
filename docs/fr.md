@@ -213,3 +213,5 @@ Les données sont modifiées : les prévisions sont filtrées par arrêt et par
 ligne puis résumées (prochain passage, retard en minutes entières, nombre
 d’annulations, nombre d’avis et texte du principal). Les tableaux des gares et
 des lignes viennent du GTFS des trains d’exo.
+
+exo et son logo sont des marques du RTM. Cette intégration est non officielle, sans lien avec le RTM ni approuvée par le RTM.

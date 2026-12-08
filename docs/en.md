@@ -208,3 +208,5 @@ The data is modified: the predictions are filtered by stop and route and
 summarised (next departure, delay in whole minutes, count of cancellations,
 count of alerts and the text of the main one). The station and line tables
 come from exo's train GTFS.
+
+exo and its logo are trademarks of the RTM. This integration is unofficial and is not affiliated with, endorsed or sponsored by the RTM.

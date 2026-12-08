@@ -39,3 +39,5 @@ nor endorsed by exo nor the ARTM.
 - The Transitland feed registry (transitland-atlas): read only to learn the
   paths of the exo feeds
   (`/api/opendata/v1/<NETWORK>/tripupdate|alert`) and the network codes.
+
+exo and its logo are trademarks of the RTM. This integration is unofficial and is not affiliated with, endorsed or sponsored by the RTM.

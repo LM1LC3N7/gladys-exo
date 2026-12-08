@@ -82,3 +82,4 @@
 - The model of the pace, the pauses, the refusal and /data is the one of
   gladys-deutsche-bahn (reviewed in three rounds), adapted to one feed per
   network.
+- 2026-12-08 — Logo: forbidden; https://exo.quebec/fr/conditions-utilisation: the RTM and its logotype are an official mark of a public authority, use of official marks is prohibited and no licence is granted. Trademark notice added. Holder read there: the RTM (the page does not expand the acronym; footer: © exo).

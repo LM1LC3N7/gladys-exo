@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for exo (README, docs, third-party notices); no logo, the exo terms of use forbid the use of its official marks
+
 ## [0.1.1] - 2026-11-19
 
 ### Added
